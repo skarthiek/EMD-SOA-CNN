@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+
+# Caches and temporary files
+__pycache__/
+*.pyc
+.DS_Store
+
+# Data and models (large generated files)
+data/
+
+# Generated plots
+plots/
